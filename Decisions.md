@@ -32,10 +32,12 @@ We maintain two primary branches in our version control workflow: main and devel
 It's important to note that all feature branches are created from the development branch. This ensures that new features are developed and tested within the development environment before being merged into the main branch for deployment to production.
 
 ---
+
 ## 2024-02-21
+
 ### Adding a Status Column to the Competence Profile Table
 
-We as a group decided to add an extra column in the table competence_profile called status. We achieved this by running a SQL UPDATE statement to add a new column to the table and set the default value to "unhandled". This is too be able to see/change the status of an applicant on the recruiter page. How to do it is found in [here](https://github.com/Lillfrallan/IV1201-Project/wiki/Alter-the-table)
+We as a group decided to add an extra column in the table competence_profile called status. We achieved this by running a SQL UPDATE statement to add a new column to the table and set the default value to "unhandled". This is to be able to see/change the status of an applicant on the recruiter page. The guide is found [here](https://github.com/Lillfrallan/IV1201-Project/wiki/Alter-the-table)
 
 
 
