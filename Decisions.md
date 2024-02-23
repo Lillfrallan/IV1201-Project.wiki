@@ -35,6 +35,7 @@ It's important to note that all feature branches are created from the developmen
 ## 2024-02-21
 ### Adding a Status Column to the Competence Profile Table
 
-We as a group decided to add an extra column in the table competence_profile called status. We achieved this by running a SQL UPDATE statement to add a new column to the table and set the default value to "unhandled". This is too be able to see/change the status of an applicant on the recruiter page. How to do it is found in the 
+We as a group decided to add an extra column in the table competence_profile called status. We achieved this by running a SQL UPDATE statement to add a new column to the table and set the default value to "unhandled". This is too be able to see/change the status of an applicant on the recruiter page. How to do it is found in [here](https://github.com/Lillfrallan/IV1201-Project/wiki/Alter-the-table)
+
 
 
