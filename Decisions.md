@@ -39,5 +39,8 @@ It's important to note that all feature branches are created from the developmen
 
 We as a group decided to add an extra column in the table competence_profile called status. We achieved this by running a SQL UPDATE statement to add a new column to the table and set the default value to "unhandled". This is to be able to see/change the status of an applicant on the recruiter page. The guide is found [here](https://github.com/Lillfrallan/IV1201-Project/wiki/Alter-the-table)
 
+## 2024-02-27
 
+### Encrypting all Passwords
 
+A decision was made to add encryption for registering a new user and for user logging in. For already existing users, a java script was written to fetch all users from the database, encrypt each password and update the database. However, the script will not be uploaded to Github to avoid possible conflicts or further database altering
