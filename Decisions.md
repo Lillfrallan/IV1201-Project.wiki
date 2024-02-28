@@ -44,3 +44,7 @@ We as a group decided to add an extra column in the table competence_profile cal
 ### Encrypting all Passwords
 
 A decision was made to add encryption for registering a new user and for user logging in. For already existing users, a java script was written to fetch all users from the database, encrypt each password and update the database. However, the script will not be uploaded to Github to avoid possible conflicts or further database altering.
+
+### Temporary Storage of User Data
+
+Java Spring Security stores for instance the username during a user session on the server by default. This helps retrieve other user data from the database. However, by storing further user data during a session the database queries for fetching user data are effectively omitted resulting in faster execution overall.
