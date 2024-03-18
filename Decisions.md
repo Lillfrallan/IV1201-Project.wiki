@@ -48,3 +48,7 @@ A decision was made to add encryption for registering a new user and for user lo
 ### Temporary Storage of User Data
 
 Java Spring Security stores for instance the username during a user session on the server by default. This helps retrieve other user data from the database. However, by storing further user data during a session the database queries for fetching user data are effectively omitted resulting in faster execution overall.
+
+## 2024-03-05
+### Browser Compatibility
+Browser compatibility is done whenever we merge to the developer branch. Firefox, Microsoft Edge, Safari and Chrome were manually launched and checked that every button to ensure they worked as intended. 
